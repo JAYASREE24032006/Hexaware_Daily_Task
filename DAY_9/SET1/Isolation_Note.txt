@@ -1,0 +1,9 @@
+Task 5 - Isolation levels and transaction cost
+Run the following in two separate SQL Server query windows after transfer.sql.
+Session A: USE BankTransferDB; SET TRANSACTION ISOLATION LEVEL READ COMMITTED; BEGIN TRAN; SELECT Balance FROM Account WHERE AccountID=1;
+Session B: USE BankTransferDB; UPDATE Account SET Balance=Balance+100 WHERE AccountID=1;
+Session A: SELECT Balance FROM Account WHERE AccountID=1; COMMIT;
+Expected: 8000 then 8100. READ COMMITTED prevents dirty reads but allows non-repeatable reads.
+Reset the balance to 8000 before repeating. In Session A replace READ COMMITTED with SNAPSHOT. Execute the same steps: both reads return 8000 because the transaction sees a consistent version. Session B commits 8100. Reset after the demonstration.
+MongoDB transactions require a replica set or sharded cluster. They provide atomic debit, credit and ledger writes, but incur coordination, version retention, retry and latency overhead compared with single-document updates.
+ACID: atomicity means all changes succeed or none; consistency preserves balance rules; isolation separates concurrent operations; durability preserves committed changes.
