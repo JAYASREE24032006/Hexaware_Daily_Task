@@ -1,0 +1,13 @@
+﻿Reference ID,Issue Type,Epic ID,Epic Name,Summary,User Story,MoSCoW Priority,Jira Priority,Story Points,Status,Labels,Business Value (1-5),Value/Effort
+HAB-101,Story,EP-01,Appointment Booking,Find doctors by department,"As a patient, I want to filter doctors by department so that I can choose a suitable specialist.",Must Have,High,3,To Do,must-have,5,1.67
+HAB-102,Story,EP-01,Appointment Booking,View consultation slots,"As a patient, I want to view open slots for a doctor so that I can choose a suitable time.",Must Have,High,3,To Do,must-have,5,1.67
+HAB-105,Story,EP-02,Rescheduling and Cancellation,Cancel future appointment,"As a patient, I want to cancel my confirmed future booking so that I can release the slot.",Must Have,High,3,To Do,must-have,5,1.67
+HAB-103,Story,EP-01,Appointment Booking,Confirm appointment,"As a patient, I want to reserve an open slot so that I can secure a consultation.",Must Have,High,5,To Do,must-have,5,1.0
+HAB-104,Story,EP-02,Rescheduling and Cancellation,Change appointment time,"As a patient, I want to move my booking to another open slot so that I can attend at a convenient time.",Must Have,High,5,To Do,must-have,5,1.0
+HAB-110,Story,EP-04,Doctor Schedule Management,Publish consultation slots,"As a doctor, I want to publish available times so that I can allow valid bookings.",Must Have,High,5,To Do,must-have,5,1.0
+HAB-107,Story,EP-03,Appointment Reminders,Receive booking alert,"As a patient, I want to receive confirmation details so that I can keep a record of my visit.",Should Have,Medium,3,To Do,should-have,4,1.33
+HAB-108,Story,EP-03,Appointment Reminders,Get visit reminder,"As a patient, I want to receive a reminder 24 hours before a visit so that I can avoid missing it.",Should Have,Medium,3,To Do,should-have,4,1.33
+HAB-111,Story,EP-04,Doctor Schedule Management,Block unavailable slot,"As a scheduler, I want to block an unbooked slot so that I can prevent invalid bookings.",Should Have,Medium,3,To Do,should-have,4,1.33
+HAB-106,Story,EP-02,Rescheduling and Cancellation,View appointment history,"As a patient, I want to view previous appointment changes so that I can verify my bookings.",Could Have,Low,2,To Do,could-have,2,1.0
+HAB-109,Story,EP-03,Appointment Reminders,Set reminder preference,"As a patient, I want to turn reminders on or off so that I can control notifications.",Could Have,Low,2,To Do,could-have,2,1.0
+HAB-112,Story,EP-04,Doctor Schedule Management,View daily consultations,"As a doctor, I want to view my daily appointment list so that I can prepare for patients.",Could Have,Low,3,To Do,could-have,2,0.67

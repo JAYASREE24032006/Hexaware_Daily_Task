@@ -1,0 +1,13 @@
+﻿Reference ID,Issue Type,Epic ID,Epic Name,Summary,User Story,MoSCoW Priority,Jira Priority,Story Points,Status,Labels,Business Value (1-5),Value/Effort
+GRO-101,Story,EP-01,Browse and Search,Browse grocery aisles,"As a shopper, I want to browse groceries by category so that I can find household essentials.",Must Have,High,3,To Do,must-have,5,1.67
+GRO-102,Story,EP-01,Browse and Search,Search by item name,"As a shopper, I want to search by grocery name so that I can locate a specific item.",Must Have,High,3,To Do,must-have,5,1.67
+GRO-103,Story,EP-01,Browse and Search,Filter available stock,"As a shopper, I want to filter out unavailable groceries so that I can avoid unavailable items.",Should Have,Medium,3,To Do,should-have,4,1.33
+GRO-104,Story,EP-01,Browse and Search,Inspect pack details,"As a shopper, I want to see price and pack size so that I can choose the right quantity.",Must Have,High,2,To Do,must-have,5,2.5
+GRO-105,Story,EP-02,Cart and Checkout,Add grocery to basket,"As a shopper, I want to add an available item so that I can prepare my order.",Must Have,High,3,To Do,must-have,5,1.67
+GRO-106,Story,EP-02,Cart and Checkout,Edit basket quantity,"As a shopper, I want to change item quantity so that I can buy the amount I need.",Should Have,Medium,3,To Do,should-have,4,1.33
+GRO-107,Story,EP-02,Cart and Checkout,Choose delivery window,"As a shopper, I want to select an open delivery window so that I can receive groceries conveniently.",Must Have,High,5,To Do,must-have,5,1.0
+GRO-108,Story,EP-02,Cart and Checkout,Pay for groceries,"As a shopper, I want to complete secure payment so that I can confirm my order.",Must Have,High,8,To Do,must-have,5,0.62
+GRO-109,Story,EP-03,Delivery Tracking,Check order progress,"As a shopper, I want to view current order status so that I can know when groceries will arrive.",Must Have,High,3,To Do,must-have,5,1.67
+GRO-110,Story,EP-03,Delivery Tracking,View arrival estimate,"As a shopper, I want to see estimated arrival time so that I can plan to receive my order.",Should Have,Medium,3,To Do,should-have,4,1.33
+GRO-111,Story,EP-03,Delivery Tracking,Get dispatch alert,"As a shopper, I want to receive an out-for-delivery alert so that I can prepare for arrival.",Could Have,Low,3,To Do,could-have,2,0.67
+GRO-112,Story,EP-03,Delivery Tracking,Review delivery history,"As a shopper, I want to view past status updates so that I can check delivery progress.",Could Have,Low,2,To Do,could-have,2,1.0

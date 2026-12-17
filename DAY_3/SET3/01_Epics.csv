@@ -1,0 +1,5 @@
+﻿Epic ID,Epic Name,Epic Goal,Jira Priority,Status
+EP-01,Appointment Booking,"Support appointment booking through find doctors by department, view consultation slots, confirm appointment.",High,To Do
+EP-02,Rescheduling and Cancellation,"Support rescheduling and cancellation through change appointment time, cancel future appointment, view appointment history.",High,To Do
+EP-03,Appointment Reminders,"Support appointment reminders through receive booking alert, get visit reminder, set reminder preference.",High,To Do
+EP-04,Doctor Schedule Management,"Support doctor schedule management through publish consultation slots, block unavailable slot, view daily consultations.",High,To Do

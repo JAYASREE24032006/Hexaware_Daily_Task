@@ -1,0 +1,4 @@
+﻿Epic ID,Epic Name,Epic Goal,Jira Priority,Status
+EP-01,Browse and Search,"Support browse and search through browse grocery aisles, search by item name, filter available stock, inspect pack details.",High,To Do
+EP-02,Cart and Checkout,"Support cart and checkout through add grocery to basket, edit basket quantity, choose delivery window, pay for groceries.",High,To Do
+EP-03,Delivery Tracking,"Support delivery tracking through check order progress, view arrival estimate, get dispatch alert, review delivery history.",High,To Do

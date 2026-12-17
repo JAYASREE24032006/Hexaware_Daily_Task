@@ -1,0 +1,5 @@
+﻿Epic ID,Epic Name,Epic Goal,Jira Priority,Status
+EP-01,Claim Registration,"Support claim registration through enter claim details, submit claim, view claim receipt.",High,To Do
+EP-02,Document Upload,"Support document upload through upload claim evidence, replace rejected document, view document checklist.",High,To Do
+EP-03,Claim Tracking,"Support claim tracking through check claim status, view claim timeline, read information request.",High,To Do
+EP-04,Settlement Notifications,"Support settlement notifications through receive settlement alert, view settlement amount, receive payment update.",High,To Do

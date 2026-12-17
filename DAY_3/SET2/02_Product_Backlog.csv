@@ -1,0 +1,13 @@
+﻿Reference ID,Issue Type,Epic ID,Epic Name,Summary,User Story,MoSCoW Priority,Jira Priority,Story Points,Status,Labels,Business Value (1-5),Value/Effort
+ICP-101,Story,EP-01,Claim Registration,Enter claim details,"As a policyholder, I want to enter policy number and incident details so that I can start a claim.",Must Have,High,5,To Do,must-have,5,1.0
+ICP-102,Story,EP-01,Claim Registration,Submit claim,"As a policyholder, I want to submit validated claim details so that I can obtain a claim reference.",Must Have,High,5,To Do,must-have,5,1.0
+ICP-103,Story,EP-01,Claim Registration,View claim receipt,"As a policyholder, I want to view my submission receipt so that I can retain proof of registration.",Should Have,Medium,2,To Do,should-have,4,2.0
+ICP-104,Story,EP-02,Document Upload,Upload claim evidence,"As a policyholder, I want to upload a PDF or image so that I can support my claim.",Must Have,High,5,To Do,must-have,5,1.0
+ICP-105,Story,EP-02,Document Upload,Replace rejected document,"As a policyholder, I want to replace a rejected file so that I can correct my evidence.",Should Have,Medium,3,To Do,should-have,4,1.33
+ICP-106,Story,EP-02,Document Upload,View document checklist,"As a policyholder, I want to see required documents so that I can complete my submission.",Should Have,Medium,3,To Do,should-have,4,1.33
+ICP-107,Story,EP-03,Claim Tracking,Check claim status,"As a policyholder, I want to view current claim status so that I can know its progress.",Must Have,High,3,To Do,must-have,5,1.67
+ICP-108,Story,EP-03,Claim Tracking,View claim timeline,"As a policyholder, I want to view dated status changes so that I can understand claim history.",Should Have,Medium,3,To Do,should-have,4,1.33
+ICP-109,Story,EP-03,Claim Tracking,Read information request,"As a policyholder, I want to view requests for additional information so that I can respond promptly.",Should Have,Medium,3,To Do,should-have,4,1.33
+ICP-110,Story,EP-04,Settlement Notifications,Receive settlement alert,"As a policyholder, I want to receive an alert when settlement is approved so that I can know the outcome.",Must Have,High,5,To Do,must-have,5,1.0
+ICP-111,Story,EP-04,Settlement Notifications,View settlement amount,"As a policyholder, I want to view approved settlement amount so that I can verify the decision.",Must Have,High,3,To Do,must-have,5,1.67
+ICP-112,Story,EP-04,Settlement Notifications,Receive payment update,"As a policyholder, I want to receive a payment status alert so that I can know when payment is processed.",Should Have,Medium,5,To Do,should-have,4,0.8
