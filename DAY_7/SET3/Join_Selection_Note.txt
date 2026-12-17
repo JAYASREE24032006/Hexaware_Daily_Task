@@ -1,0 +1,16 @@
+Report 1: LEFT JOIN preserves unmatched rows.
+Report 2: INNER JOIN matches related records.
+Report 3: INNER JOIN matches related records.
+Report 4: LEFT JOIN preserves unmatched rows.
+Report 5: LEFT JOIN preserves unmatched rows.
+Report 6: Subquery filters records using a separate result.
+Report 7: Subquery filters records using a separate result.
+Report 8: Subquery filters records using a separate result.
+Report 9: LEFT JOIN preserves unmatched rows.
+Report 10: LEFT JOIN preserves unmatched rows.
+Report 11: LEFT JOIN preserves unmatched rows.
+Report 12: Subquery filters records using a separate result.
+Report 13: LEFT JOIN preserves unmatched rows.
+$lookup preserves the parent document and returns matching documents in an array. SQL joins normally produce separate rows. Embedding is preferable for bounded, frequently read child data; references suit shared or growing data.
+IN is concise for membership; EXISTS is clearer for existence checks. JOIN rewrites need DISTINCT when multiple matches exist.
+NOT IN with a NULL can evaluate to UNKNOWN; NOT EXISTS avoids this. ALL over an empty set is true; ANY over an empty set is false.
