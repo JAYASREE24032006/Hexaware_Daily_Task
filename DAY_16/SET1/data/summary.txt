@@ -1,0 +1,7 @@
+Failure Summary
+ValueError: 1
+InvalidAmountError: 2
+Payment Summary
+UPI: 2,008,700.00
+Total Failures: 3
+Total Amount: 2,008,700.00
